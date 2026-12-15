@@ -7,6 +7,7 @@ This project is about binary trees in C. We learn how to make nodes, go through 
 - `binary_trees.h` - the header with the struct and all the prototypes
 - `0-binary_tree_node.c` - makes a new binary tree node
 - `1-binary_tree_insert_left.c` - puts a new node as the left child of a node
+- `2-binary_tree_insert_right.c` - puts a new node as the right child of a node
 
 ## Compile
 
