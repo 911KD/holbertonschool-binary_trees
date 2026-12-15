@@ -30,4 +30,7 @@ void binary_tree_print(const binary_tree_t *tree);
 /* task 0 */
 binary_tree_t *binary_tree_node(binary_tree_t *parent, int value);
 
+/* task 1 */
+binary_tree_t *binary_tree_insert_left(binary_tree_t *parent, int value);
+
 #endif /* BINARY_TREES_H */
