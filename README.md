@@ -10,6 +10,7 @@ This project is about binary trees in C. We learn how to make nodes, go through 
 - `2-binary_tree_insert_right.c` - puts a new node as the right child of a node
 - `3-binary_tree_delete.c` - deletes a whole binary tree
 - `4-binary_tree_is_leaf.c` - checks if a node is a leaf
+- `5-binary_tree_is_root.c` - checks if a node is the root
 
 ## Compile
 
