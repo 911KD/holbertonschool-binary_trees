@@ -45,4 +45,7 @@ int binary_tree_is_leaf(const binary_tree_t *node);
 /* task 5 */
 int binary_tree_is_root(const binary_tree_t *node);
 
+/* task 15 */
+int binary_tree_is_full(const binary_tree_t *tree);
+
 #endif /* BINARY_TREES_H */
